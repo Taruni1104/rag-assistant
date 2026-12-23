@@ -25,3 +25,19 @@ Do not commit credentials or private source documents. Validate retrieval output
 
 ## Stack
 Python, LangChain, Chroma, Hugging Face embeddings, IBM watsonx.
+
+## Reproducible offline retrieval demo
+
+The standalone Streamlit demo combines LangChain's current text splitter with
+deterministic lexical ranking on a supplied fictional policy. It shows retrieved
+source chunks and ranking scores; it does not use embeddings, a generative model,
+or external services. It is an educational baseline, not an implemented chatbot.
+
+```bash
+python -m pip install -r requirements-demo.txt
+streamlit run demo_app.py
+python -m unittest discover -s tests
+```
+
+The original Chroma, Hugging Face, and watsonx experiments remain separate and
+require their own dependencies, documents and permitted provider environments.

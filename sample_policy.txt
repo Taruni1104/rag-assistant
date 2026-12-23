@@ -1,0 +1,17 @@
+Sample workplace policy (fictional training data)
+This document is provided only for demonstrating document retrieval. It is not a real employer policy.
+
+Smoking policy
+Smoking and vaping are not permitted inside office buildings or near building entrances. Designated outdoor smoking areas may be used. Employees should follow posted signage.
+
+Remote work policy
+Employees may request remote work days from their manager. Company devices should be protected by a strong password and kept up to date. Sensitive documents should be stored only in approved systems.
+
+Mobile device policy
+Personal mobile devices may be used during breaks. Work-related access must follow security requirements such as multi-factor authentication. Lost company devices should be reported promptly.
+
+Leave policy
+Employees should request planned leave using the approved scheduling system. Unplanned absence should be communicated to the manager as soon as practical.
+
+Travel policy
+Business travel must be approved before bookings are made. Keep receipts for eligible business expenses and submit reimbursement requests according to the finance team's process.
